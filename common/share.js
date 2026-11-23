@@ -13,7 +13,7 @@ export default {
 	// 微信初始化分享
 	init(options = {}) {
 		Object.keys(config).forEach(key => {
-			if (Object.hasOwn(options, key)) {
+			if (Object.prototype.hasOwnProperty.call(options, key)) {
 				config[key] = options[key]
 			}
 		})
