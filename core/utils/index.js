@@ -1,3 +1,4 @@
+/* ##### 以 h5-factory 项目的为准 ##### */
 import browserDetect from "./browserDetect"
 import clock from "./clock"
 import copyText from "./copyText"
