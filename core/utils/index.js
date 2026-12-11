@@ -21,6 +21,7 @@ import jsonp from "./jsonp"
 import matchUserAgent from "./matchUserAgent"
 import queryString from "./queryString"
 import throttle from "./throttle"
+import generateUUID from "./generateUUID"
 
 export {
 	browserDetect,
@@ -46,4 +47,5 @@ export {
 	matchUserAgent,
 	queryString,
 	throttle,
+	generateUUID
 }
